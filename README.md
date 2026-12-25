@@ -78,7 +78,7 @@ About **₹3,130** for one hand-wired sensor, before delivery. Prices were seen 
 | 1N4733A zener diode, 5.1 V 1 W ([pack of 5](https://www.electroncomponents.com/5V1-Zener-Diode-1W-IN4733)) | 15 |
 | About 410 g of ASA filament | 410 (est.) |
 | Stainless screws: M2.5 × 10 mm pan head (4, for the hood); M2.5 × 14 mm, 4 countersunk (bracket) and 3 pan head (tray); M2.5 × 12 mm countersunk with plain nuts (4, for the sunshade); four 5 mm screws for the bracket; two 4 mm pan head screws for the pod, brass if you can get them | 130 (est.) |
-| Four-core outdoor cable of up to 1 m and at most 5 mm thick, cable ties, neutral-cure silicone, foam tape, thin wire, heat-shrink tube | 150 (est.) |
+| Four-core outdoor cable of up to 1 m and at most 5 mm thick, cable ties, neutral-cure silicone, foam tape, a soft foam pad for the circuit board, thin wire, heat-shrink tube | 150 (est.) |
 
 The sensor chip has to be an **MMC5983MA**. Boards with an HMC5883L, QMC5883L or MMC5603 look alike but need another program. We could not open the shop's page to check the board's size and pins, so look at them before you order.
 
@@ -172,7 +172,12 @@ The board replaces the wiring in the solar case. The radio boards are the same b
 5. Bring the pod's cable up through the case and the tray's opening before you crimp its plug. Check each of its four wires with the meter.
 6. Give it power from USB only at first, without the battery, and load the program.
 
-Then follow [Putting it together](#putting-it-together), but **screw the tray down first**. Pass the cable ties through the tray's slots, lay the board on 2.5 mm thick foam tape that does not conduct, and close the ties over it. The steel heads of the tray's screws lie just below the board, so put insulating tape over them, and check that every pin is cut to 2 mm or less. No pin may touch a head. Use no screws here, because the battery is right below. Check the battery's polarity with a meter, plug it in without USB, and keep the antenna away from the board and the battery.
+Then follow [Putting it together](#putting-it-together), but **screw the tray down first**. Then:
+
+1. **Put insulating tape over the heads of the tray's screws.** They are steel and lie just below the board. Check that every pin is cut to 2 mm or less: no pin may touch a head.
+2. Lay the board on 2.5 mm thick foam tape that does not conduct. Use no screws, because the battery is right below, and no cable ties, because the tray's slots cannot hold this board.
+3. Stick a pad of soft foam, about 10 × 15 mm and 5 mm thick, on top of the radio board, on the side toward the middle of the case, clear of the nuts under the hood's roof. The closed hood presses on it lightly and keeps the board down. The gap there is about 3.9 mm by our drawing, so measure yours, and make the pad 1 to 1.5 mm thicker than the gap.
+4. Check the battery's polarity with a meter, and plug it in without USB. Keep the antenna away from the board and the battery.
 
 The height of the radio kit's sockets is our estimate, so measure a kit before you order boards. The board needs the 3 mm taller hood of these files.
 
@@ -198,7 +203,7 @@ First load the firmware and try everything on the table. **Finish all the solder
 
 1. Bring the cable up through the bracket and the case base before you solder it. It is at most 1 m long.
 2. Screw the base to the bracket from below, with four countersunk M2.5 × 14 mm screws. Their heads sit 8 mm deep, and a long side of the case faces the post.
-3. Lead the cable up through the tray's opening, strap both boards to the tray, and finish all the wiring with the battery out of the case and unplugged. Put a cable tie round the cable inside, so that it cannot be pulled out.
+3. Lead the cable up through the tray's opening, strap the two joined radio boards to the tray with a cable tie through the two slots beside them, and finish all the wiring with the battery out of the case and unplugged. Put a cable tie round the cable inside, so that it cannot be pulled out.
 4. At the other end, push the cable into the pod from below and solder it to the sensor board. Stick the board flat to the pod's floor with foam tape. It must not be able to move. Tie the cable to the tongue under the pod with a **plastic** cable tie.
 5. Try the sensor again. Then coat the solder joints with neutral-cure silicone, close the cable's hole with it, and glue on the lid with a bead all round. Use no screws and no metal clips here.
 6. Tape the battery to the base with the heat switch touching it, then screw the tray over them with three **M2.5 × 14 mm** screws. Shorter ones barely grip, and the boards could then shift onto the battery.
