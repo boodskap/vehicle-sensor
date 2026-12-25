@@ -176,7 +176,7 @@ Then follow [Putting it together](#putting-it-together), but **screw the tray do
 
 1. **Put insulating tape over the heads of the tray's screws.** They are steel and lie just below the board. Check that every pin is cut to 2 mm or less: no pin may touch a head.
 2. Lay the board on 2.5 mm thick foam tape that does not conduct. Use no screws, because the battery is right below, and no cable ties, because the tray's slots cannot hold this board.
-3. Stick a pad of soft foam, about 10 × 15 mm and 5 mm thick, on top of the radio board, on the side toward the middle of the case, clear of the nuts under the hood's roof. The closed hood presses on it lightly and keeps the board down. The gap there is about 3.9 mm by our drawing, so measure yours, and make the pad 1 to 1.5 mm thicker than the gap.
+3. Stick a pad of soft foam, about 10 × 12 mm and 7 mm thick, on the flat top of the radio board, between its two rows of pin tips and at the end away from its button. The closed hood presses on it lightly and keeps the board down. The gap to the hood's roof is 5.7 mm in the 3D model. Measure yours, and take foam that is 1 to 1.5 mm thicker than the gap.
 4. Check the battery's polarity with a meter, and plug it in without USB. Keep the antenna away from the board and the battery.
 
 The height of the radio kit's sockets is our estimate, so measure a kit before you order boards. The board needs the 3 mm taller hood of these files.
