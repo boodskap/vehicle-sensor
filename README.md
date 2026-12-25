@@ -172,7 +172,7 @@ The board replaces the wiring in the solar case. The radio boards are the same b
 5. Bring the pod's cable up through the case and the tray's opening before you crimp its plug. Check each of its four wires with the meter.
 6. Give it power from USB only at first, without the battery, and load the program.
 
-Then follow [Putting it together](#putting-it-together), but **screw the tray down first**. Pass the cable ties through the tray's slots, lay the board on 2.5 mm thick foam tape that does not conduct, and close the ties over it. The steel heads of the tray's screws lie just below the board: no pin may touch them. Use no screws here, because the battery is right below. Check the battery's polarity with a meter, plug it in without USB, and keep the antenna away from the board and the battery.
+Then follow [Putting it together](#putting-it-together), but **screw the tray down first**. Pass the cable ties through the tray's slots, lay the board on 2.5 mm thick foam tape that does not conduct, and close the ties over it. The steel heads of the tray's screws lie just below the board, so put insulating tape over them, and check that every pin is cut to 2 mm or less. No pin may touch a head. Use no screws here, because the battery is right below. Check the battery's polarity with a meter, plug it in without USB, and keep the antenna away from the board and the battery.
 
 The height of the radio kit's sockets is our estimate, so measure a kit before you order boards. The board needs the 3 mm taller hood of these files.
 

@@ -3,8 +3,8 @@
  "z": 19.85,
  "ignore": ["Controller and LoRa radio"],
  "add": [
-  {"name": "Tray screw head, back right", "box": [4.6, 4.6, 2], "at": [31, 15.5, 17.35]},
-  {"name": "Tray screw head, front right", "box": [4.6, 4.6, 2], "at": [31, -15.5, 17.35]},
+  {"name": "Tray screw head, back right", "box": [5, 5, 2.1], "at": [31, 15.5, 17.35]},
+  {"name": "Tray screw head, front right", "box": [5, 5, 2.1], "at": [31, -15.5, 17.35]},
   {"name": "Sunshade nut and screw, back right", "box": [5, 5, 2.5], "at": [27, 14.5, 36.9]},
   {"name": "Sunshade nut and screw, front right", "box": [5, 5, 2.5], "at": [27, -14.5, 36.9]}
  ]
