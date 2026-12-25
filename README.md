@@ -142,7 +142,7 @@ The board replaces the wiring in the solar case. The radio boards are the same b
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it.
 
-**What is different from the hand wiring:** a transistor keeps a reversed battery away from the XIAO, two 10 kΩ resistors hold up SCL and SDA in case the sensor board has none, and three capacitors steady the supply. D0 is not joined to the radio board, so no pin has to be cut.
+**What is different from the hand wiring:** a transistor keeps a reversed battery away from the XIAO, two 10 kΩ resistors hold up SCL and SDA in case the sensor board has none, and three capacitors steady the supply. A surge protection chip (U3, USBLC6-2SC6) sits right at the pod cable's plug, with 47 Ω in the cable's supply (R6) and 100 Ω in SCL and SDA (R4 and R5) behind it. It is meant to take static and the spikes that distant lightning puts on the cable, and does not help against a direct or near strike. D0 is not joined to the radio board, so no pin has to be cut.
 
 **Files,** in [`hardware/pcb`](hardware/pcb):
 
@@ -302,7 +302,7 @@ Solar charging stops while the battery is above 40 °C, which on a hot day can m
   | Sensor pod on two screws | 3.5 | 2.7 | 3.0 |
 
   A poor print of the bracket could break at about 70% of that pull. The bracket's load for 10 years came out far above the goal. Screws, bands and the post were not checked, and a car that hits it will break it. Do not put it where it could fall on somebody.
-- **Lightning** near the post can destroy the electronics.
+- **Lightning** near the post can destroy the electronics. The circuit board's surge chip is only for static and distant storms, and does not change this.
 - **Privacy.** It says when people are at home. Readings to the home receiver are signed, so they cannot be forged without your key, but they are not encrypted. LoRaWAN encrypts them. Tell the people who live with it, and do not watch a neighbour's drive or a public road.
 - **Radio rules.** The home link uses 865.4 MHz, in India's licence-exempt 865 to 868 MHz band. Other countries have other rules.
 
@@ -323,7 +323,7 @@ A snug cardboard box, 320 x 300 x 140 mm inside, with pockets cut from flat ther
 - A second kind of sensor, such as radar or ultrasound, to confirm a car.
 - An acceleration sensor in the pod, to tell a pod that was knocked or tilts from a car.
 - A sensor that wakes the processor by itself, in place of looking twice a second.
-- One circuit board with its own certified radio module in place of the two bought boards, with protection against surges on the cable. A small one for the magnetic sensor in a sealed, potted pod, which could also go into the ground.
+- One circuit board with its own certified radio module in place of the two bought boards, with tested protection against surges on the cable. A small one for the magnetic sensor in a sealed, potted pod, which could also go into the ground.
 - A cell for high temperatures, or lithium iron phosphate, and a charger with a temperature sensor.
 - A different key in each unit, set at the factory, and encryption on the home link too.
 - A watchdog, software updates by radio or Bluetooth, and a test jig with a coil for the production line.

@@ -1,5 +1,5 @@
 (kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "dfaf2860-6a1e-5a02-9bd0-904398b22b69") (paper "A3")
-(title_block (title "Vehicle sensor board") (date "2026-12-25") (rev "0.1") (company "Boodskap, MIT licence") (comment 1 "Untested prototype"))
+(title_block (title "Vehicle sensor board") (date "2026-12-25") (rev "0.2") (company "Boodskap, MIT licence") (comment 1 "Untested prototype"))
 (lib_symbols (symbol "boodskap:XIAO_nRF52840"
     (exclude_from_sim no)
     (in_bom yes)
@@ -1517,6 +1517,339 @@
             (font
               (size 1.27 1.27))))))
     (embedded_fonts no))
+(symbol "Power_Protection:USBLC6-2SC6"
+    (pin_names
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0.635 5.715 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "USBLC6-2SC6"
+      (at 0.635 3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+      (at 1.27 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+      (at 1.27 -8.255 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "usb ethernet video"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "SOT?23*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "USBLC6-2SC6_0_0"
+      (circle
+        (center -1.524 0)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center -0.508 2.032)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center -0.508 -4.572)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0.508 2.032)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0.508 -4.572)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 1.524 -2.54)
+        (radius 0.0001)
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "USBLC6-2SC6_0_1"
+      (polyline
+        (pts
+          (xy -2.54 0)
+          (xy 2.54 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.54 -2.54)
+          (xy 2.54 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.032 0.508)
+          (xy -1.016 0.508)
+          (xy -1.524 1.524)
+          (xy -2.032 0.508))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.032 -3.048)
+          (xy -1.016 -3.048))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.016 1.524)
+          (xy -2.032 1.524))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.016 -4.064)
+          (xy -2.032 -4.064)
+          (xy -1.524 -3.048)
+          (xy -1.016 -4.064))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.508 -1.143)
+          (xy -0.508 -0.762)
+          (xy 0.508 -0.762))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy -0.508 2.032)
+          (xy 0.508 2.032)
+          (xy 0 1.524)
+          (xy 0 -4.064)
+          (xy -0.508 -4.572)
+          (xy 0.508 -4.572)
+          (xy 0 -5.08))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.508 -1.778)
+          (xy -0.508 -1.778)
+          (xy 0 -0.762)
+          (xy 0.508 -1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.016 1.524)
+          (xy 2.032 1.524))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.016 -3.048)
+          (xy 2.032 -3.048))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.032 0.508)
+          (xy 1.016 0.508)
+          (xy 1.524 1.524)
+          (xy 2.032 0.508))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.032 -4.064)
+          (xy 1.016 -4.064)
+          (xy 1.524 -3.048)
+          (xy 2.032 -4.064))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "USBLC6-2SC6_1_1"
+      (rectangle
+        (start -2.54 2.794)
+        (end 2.54 -5.334)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (polyline
+        (pts
+          (xy -0.508 2.032)
+          (xy -1.524 2.032)
+          (xy -1.524 -4.572)
+          (xy -0.508 -4.572))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.508 -4.572)
+          (xy 1.524 -4.572)
+          (xy 1.524 2.032)
+          (xy 0.508 2.032))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "I/O1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 2.54)
+        (name "I/O2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 5.08 270)
+        (length 2.54)
+        (name "VBUS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -7.62 90)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 5.08 0 180)
+        (length 2.54)
+        (name "I/O1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 5.08 -2.54 180)
+        (length 2.54)
+        (name "I/O2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
 (symbol "power:PWR_FLAG"
     (power)
     (pin_numbers
@@ -1829,95 +2162,151 @@
 (label "+5V" (at 123.19 96.52 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2e753347-e204-5fd2-8461-57832f946b44"))
 (wire (pts (xy 133.35 96.52) (xy 135.89 96.52)) (stroke (width 0) (type default)) (uuid "e642a008-8ee2-5b0d-a878-9f009d7b75b1"))
 (label "SOLAR" (at 135.89 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "96cb5bef-5e53-511d-aaeb-53a22997ca72"))
-(rectangle (start 157.48 83.82) (end 226.06 127.00) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "18778c28-1079-516c-a911-ad78312ab934"))
+(rectangle (start 157.48 83.82) (end 309.88 137.16) (stroke (width 0.15) (type dash)) (fill (type none)) (uuid "18778c28-1079-516c-a911-ad78312ab934"))
 (text "Magnetic sensor in its pod" (exclude_from_sim no) (at 158.98 82.82 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "d5cbfb1c-7c72-5862-8c50-0429e48b9a0d"))
-(symbol (lib_id "Connector_Generic:Conn_01x04") (at 177.80 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f51416fe-a1cd-5547-af91-5cd601ec4ec5")
-  (property "Reference" "J4" (at 177.80 100.14 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "SENSOR" (at 177.80 116.16 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical" (at 177.80 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 177.80 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "JST XH socket, 4 pins, upright" (at 177.80 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "B4B-XH-A" (at 177.80 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol (lib_id "Connector_Generic:Conn_01x04") (at 182.88 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f51416fe-a1cd-5547-af91-5cd601ec4ec5")
+  (property "Reference" "J4" (at 182.88 105.22 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "SENSOR" (at 182.88 121.24 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "JST XH socket, 4 pins, upright" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "B4B-XH-A" (at 182.88 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "J4") (unit 1)))))
-(wire (pts (xy 172.72 104.14) (xy 170.18 104.14)) (stroke (width 0) (type default)) (uuid "a68f20a2-98d6-5d82-bca0-c11ef0bf362a"))
-(symbol (lib_id "power:+3V3") (at 170.18 104.14 90) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "5c7a1510-ba15-5ff7-9224-213111ecaa25")
-  (property "Reference" "#PWR014" (at 170.18 99.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "+3V3" (at 165.18 104.14 90) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 177.80 109.22) (xy 175.26 109.22)) (stroke (width 0) (type default)) (uuid "5a895e52-e147-514b-91e1-1f362444fab0"))
+(label "OUT_3V3" (at 175.26 109.22 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "df34ab62-f844-5151-ac51-ccc8675adbfb"))
+(wire (pts (xy 177.80 111.76) (xy 175.26 111.76)) (stroke (width 0) (type default)) (uuid "ccff24f8-3886-52cb-93d3-1e066a888967"))
+(symbol (lib_id "power:GND") (at 175.26 111.76 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "5c7a1510-ba15-5ff7-9224-213111ecaa25")
+  (property "Reference" "#PWR014" (at 175.26 106.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 170.26 111.76 90) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#PWR014") (unit 1)))))
-(wire (pts (xy 172.72 106.68) (xy 170.18 106.68)) (stroke (width 0) (type default)) (uuid "a943ba63-d2ed-586c-8844-7d0ddb0fe30e"))
-(symbol (lib_id "power:GND") (at 170.18 106.68 270) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "2a29c92d-c702-590f-ab8e-cf5209911bdf")
-  (property "Reference" "#PWR015" (at 170.18 101.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 165.18 106.68 90) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 177.80 114.30) (xy 175.26 114.30)) (stroke (width 0) (type default)) (uuid "b9167a5d-394f-5c56-83f1-d789c1f02baf"))
+(label "OUT_SCL" (at 175.26 114.30 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1b52524a-f94e-5b16-a490-f36a442a7687"))
+(wire (pts (xy 177.80 116.84) (xy 175.26 116.84)) (stroke (width 0) (type default)) (uuid "3b3e763e-23fe-51c6-820c-426919dec77c"))
+(label "OUT_SDA" (at 175.26 116.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f3a18bb5-b3db-5a5d-aade-2ba75a5dba54"))
+(symbol (lib_id "Device:R") (at 190.50 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "994a99aa-7748-5303-8ce5-9969d43333b3")
+  (property "Reference" "R2" (at 196.10 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "10k" (at 197.30 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 190.50 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 190.50 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 10k, 0805" (at 190.50 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "10k 1% 0805" (at 190.50 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "R2") (unit 1)))))
+(wire (pts (xy 190.50 107.95) (xy 190.50 105.41)) (stroke (width 0) (type default)) (uuid "bb5cabb9-6933-5122-a753-306e8a8c5825"))
+(symbol (lib_id "power:+3V3") (at 190.50 105.41 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "2a29c92d-c702-590f-ab8e-cf5209911bdf")
+  (property "Reference" "#PWR015" (at 190.50 100.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "+3V3" (at 190.50 101.21 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#PWR015") (unit 1)))))
-(wire (pts (xy 172.72 109.22) (xy 170.18 109.22)) (stroke (width 0) (type default)) (uuid "36961081-716b-588a-bf7f-6f1b0d0fd5bd"))
-(label "SCL" (at 170.18 109.22 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3a0e2957-b83b-5075-8d59-b92d0af24556"))
-(wire (pts (xy 172.72 111.76) (xy 170.18 111.76)) (stroke (width 0) (type default)) (uuid "2b85c766-101c-5b2f-aa0d-eca71282dc5f"))
-(label "SDA" (at 170.18 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c62762db-866d-5541-9d27-aba874093ac3"))
-(symbol (lib_id "Device:R") (at 187.96 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "994a99aa-7748-5303-8ce5-9969d43333b3")
-  (property "Reference" "R2" (at 193.56 105.08 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "10k" (at 194.76 107.88 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 187.96 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 187.96 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 10k, 0805" (at 187.96 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "10k 1% 0805" (at 187.96 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "R2") (unit 1)))))
-(wire (pts (xy 187.96 102.87) (xy 187.96 100.33)) (stroke (width 0) (type default)) (uuid "ce2b79ae-3f1b-5ccd-8e06-dcd504abdc3c"))
-(symbol (lib_id "power:+3V3") (at 187.96 100.33 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "98004346-d04d-5f8b-bc3f-a7c634991f70")
-  (property "Reference" "#PWR016" (at 187.96 95.33 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "+3V3" (at 187.96 96.13 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 190.50 115.57) (xy 190.50 118.11)) (stroke (width 0) (type default)) (uuid "d0bbb5ed-2646-5c01-94b4-71238618605d"))
+(label "SCL" (at 190.50 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6842f815-a946-5d13-a798-e05eea14f561"))
+(symbol (lib_id "Device:R") (at 203.20 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f8ad86f1-9071-5aee-a693-502de5c43e78")
+  (property "Reference" "R3" (at 208.80 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "10k" (at 210.00 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 203.20 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 203.20 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 10k, 0805" (at 203.20 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "10k 1% 0805" (at 203.20 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "R3") (unit 1)))))
+(wire (pts (xy 203.20 107.95) (xy 203.20 105.41)) (stroke (width 0) (type default)) (uuid "5802deaa-c53d-57a5-b4b4-b9f68cb252e1"))
+(symbol (lib_id "power:+3V3") (at 203.20 105.41 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "98004346-d04d-5f8b-bc3f-a7c634991f70")
+  (property "Reference" "#PWR016" (at 203.20 100.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "+3V3" (at 203.20 101.21 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#PWR016") (unit 1)))))
-(wire (pts (xy 187.96 110.49) (xy 187.96 113.03)) (stroke (width 0) (type default)) (uuid "78c41c11-e299-5b89-97fc-d1b6dccf9d89"))
-(label "SCL" (at 187.96 113.03 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "81b5dc31-f8f2-5306-8c60-b4a4e75f0c9c"))
-(symbol (lib_id "Device:R") (at 200.66 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f8ad86f1-9071-5aee-a693-502de5c43e78")
-  (property "Reference" "R3" (at 206.26 105.08 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "10k" (at 207.46 107.88 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 200.66 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 200.66 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Resistor 10k, 0805" (at 200.66 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "10k 1% 0805" (at 200.66 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "R3") (unit 1)))))
-(wire (pts (xy 200.66 102.87) (xy 200.66 100.33)) (stroke (width 0) (type default)) (uuid "678029b5-817f-565e-bc6e-e2dfcec1f870"))
-(symbol (lib_id "power:+3V3") (at 200.66 100.33 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "f20ed22a-4e96-59e4-baec-ea1f0e85207d")
-  (property "Reference" "#PWR017" (at 200.66 95.33 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "+3V3" (at 200.66 96.13 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 203.20 115.57) (xy 203.20 118.11)) (stroke (width 0) (type default)) (uuid "a53a56ad-c00d-52cf-9bc6-95d0582024fc"))
+(label "SDA" (at 203.20 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e7761003-a4a3-57ce-ab5c-b43f9076641a"))
+(symbol (lib_id "Device:C") (at 215.90 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3eb4074c-f33b-5042-a614-26438917d491")
+  (property "Reference" "C3" (at 221.50 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "10uF" (at 223.10 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 215.90 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 215.90 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Ceramic capacitor 10uF, X5R 10 V, 0805" (at 215.90 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "10uF X5R 10 V 0805" (at 215.90 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "C3") (unit 1)))))
+(wire (pts (xy 215.90 107.95) (xy 215.90 105.41)) (stroke (width 0) (type default)) (uuid "2053c865-0357-5772-b9bb-ca050fc2b280"))
+(label "OUT_3V3" (at 215.90 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4e1fc0f2-be82-5bd9-aac8-b97f37de5d25"))
+(wire (pts (xy 215.90 115.57) (xy 215.90 118.11)) (stroke (width 0) (type default)) (uuid "38560727-1817-5ea6-b323-f280d1001dd6"))
+(symbol (lib_id "power:GND") (at 215.90 118.11 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "f20ed22a-4e96-59e4-baec-ea1f0e85207d")
+  (property "Reference" "#PWR017" (at 215.90 113.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 215.90 122.31 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#PWR017") (unit 1)))))
-(wire (pts (xy 200.66 110.49) (xy 200.66 113.03)) (stroke (width 0) (type default)) (uuid "6bb9bb25-e506-5c03-91cf-2ec68739334d"))
-(label "SDA" (at 200.66 113.03 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c13f2d29-2e32-54b7-92e8-9c63b09ca623"))
-(symbol (lib_id "Device:C") (at 213.36 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3eb4074c-f33b-5042-a614-26438917d491")
-  (property "Reference" "C3" (at 218.96 105.08 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "10uF" (at 220.56 107.88 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 213.36 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "" (at 213.36 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "Ceramic capacitor 10uF, X5R 10 V, 0805" (at 213.36 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "10uF X5R 10 V 0805" (at 213.36 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "C3") (unit 1)))))
-(wire (pts (xy 213.36 102.87) (xy 213.36 100.33)) (stroke (width 0) (type default)) (uuid "8e511ef7-002d-5239-86cb-632cf55d6cdb"))
-(symbol (lib_id "power:+3V3") (at 213.36 100.33 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "4b271802-419d-5756-be00-fbc5221955d2")
-  (property "Reference" "#PWR018" (at 213.36 95.33 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "+3V3" (at 213.36 96.13 0) (effects (font (size 1.27 1.27))))
+(symbol (lib_id "Power_Protection:USBLC6-2SC6") (at 248.92 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7613d125-6c6b-5205-99ff-cf6ebf42fae1")
+  (property "Reference" "U3" (at 248.92 102.68 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "USBLC6-2SC6" (at 248.92 123.78 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 248.92 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 248.92 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Protection against static and surges for two wires, SOT-23-6" (at 248.92 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "USBLC6-2SC6" (at 248.92 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "U3") (unit 1)))))
+(wire (pts (xy 243.84 111.76) (xy 241.30 111.76)) (stroke (width 0) (type default)) (uuid "5d407725-c10e-5206-9ac3-8ecbd06ce455"))
+(label "OUT_SCL" (at 241.30 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e882f1e0-d618-5782-a508-116206ecbdfa"))
+(wire (pts (xy 243.84 114.30) (xy 241.30 114.30)) (stroke (width 0) (type default)) (uuid "0a8fb695-eeed-52ad-b1c4-a33db0917e6c"))
+(label "OUT_SDA" (at 241.30 114.30 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "82a98737-5387-5a8c-b259-d6178901b2f4"))
+(wire (pts (xy 248.92 106.68) (xy 248.92 104.14)) (stroke (width 0) (type default)) (uuid "dd7444fc-026c-521a-942a-4ee8c28521e5"))
+(label "OUT_3V3" (at 248.92 104.14 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9273d5c0-709e-5401-972a-d6962cd6608e"))
+(wire (pts (xy 248.92 119.38) (xy 248.92 121.92)) (stroke (width 0) (type default)) (uuid "541166fc-3ac1-52e4-a602-755f099b5bd5"))
+(symbol (lib_id "power:GND") (at 248.92 121.92 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "4b271802-419d-5756-be00-fbc5221955d2")
+  (property "Reference" "#PWR018" (at 248.92 116.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 248.92 126.12 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#PWR018") (unit 1)))))
-(wire (pts (xy 213.36 110.49) (xy 213.36 113.03)) (stroke (width 0) (type default)) (uuid "5a892818-439f-5295-bff6-ffed0d186fcd"))
-(symbol (lib_id "power:GND") (at 213.36 113.03 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "b5447d3c-ec8b-5b34-815b-785b084e1ac8")
-  (property "Reference" "#PWR019" (at 213.36 108.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 213.36 117.23 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 254.00 111.76) (xy 256.54 111.76)) (stroke (width 0) (type default)) (uuid "7b2db8b2-7eef-5879-83cf-230f8373a427"))
+(label "OUT_SCL" (at 256.54 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6a25ed0e-1dad-5970-aa88-648c50756bc0"))
+(wire (pts (xy 254.00 114.30) (xy 256.54 114.30)) (stroke (width 0) (type default)) (uuid "dffda1a5-9224-529f-b809-cbf8e7fdfce0"))
+(label "OUT_SDA" (at 256.54 114.30 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2c7dd0c9-ceb2-5484-b568-251381060608"))
+(symbol (lib_id "Device:R") (at 271.78 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a39263d3-0f4c-5f87-89f9-726d4727c920")
+  (property "Reference" "R4" (at 277.38 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "100" (at 278.58 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 100, 0805" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "100 1% 0805" (at 271.78 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "R4") (unit 1)))))
+(wire (pts (xy 271.78 107.95) (xy 271.78 105.41)) (stroke (width 0) (type default)) (uuid "8d9175cf-086c-5ae8-a086-bb847f634cf3"))
+(label "SCL" (at 271.78 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7d53100e-30d0-5caa-b5ca-76bfe62b79d5"))
+(wire (pts (xy 271.78 115.57) (xy 271.78 118.11)) (stroke (width 0) (type default)) (uuid "52664c7f-fe8a-585e-8727-8b2319fa847f"))
+(label "OUT_SCL" (at 271.78 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "37f91d6d-c2d0-5bb0-92be-56b811ed5a3b"))
+(symbol (lib_id "Device:R") (at 284.48 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f560c93e-9200-5ef7-bf53-2fd2316bb8b9")
+  (property "Reference" "R5" (at 290.08 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "100" (at 291.28 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 284.48 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 284.48 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 100, 0805" (at 284.48 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "100 1% 0805" (at 284.48 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "R5") (unit 1)))))
+(wire (pts (xy 284.48 107.95) (xy 284.48 105.41)) (stroke (width 0) (type default)) (uuid "6637c320-6059-5983-b4cf-cf32d5f93b93"))
+(label "SDA" (at 284.48 105.41 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a27e5868-c662-59c4-9c46-095d98f562b3"))
+(wire (pts (xy 284.48 115.57) (xy 284.48 118.11)) (stroke (width 0) (type default)) (uuid "e457a662-af92-55f0-a26c-84273be0e2f1"))
+(label "OUT_SDA" (at 284.48 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "eaca226b-94c1-58ac-abfb-3b385b721a6e"))
+(symbol (lib_id "Device:R") (at 297.18 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cbe7973e-1a38-5517-84f5-2e5085174ae1")
+  (property "Reference" "R6" (at 302.78 110.16 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "47" (at 303.58 112.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (at 297.18 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 297.18 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "Resistor 47, 1206" (at 297.18 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "MPN" "47 1% 1206" (at 297.18 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "R6") (unit 1)))))
+(wire (pts (xy 297.18 107.95) (xy 297.18 105.41)) (stroke (width 0) (type default)) (uuid "1dd27af5-00a4-5bbd-ae21-1b66d3defed9"))
+(symbol (lib_id "power:+3V3") (at 297.18 105.41 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "b5447d3c-ec8b-5b34-815b-785b084e1ac8")
+  (property "Reference" "#PWR019" (at 297.18 100.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "+3V3" (at 297.18 101.21 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#PWR019") (unit 1)))))
-(symbol (lib_id "power:PWR_FLAG") (at 20.32 147.32 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "19e7726d-d56b-53a6-8b1b-4ee1d64b8449")
-  (property "Reference" "#FLG01" (at 20.32 142.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "PWR_FLAG" (at 20.32 152.32 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 297.18 115.57) (xy 297.18 118.11)) (stroke (width 0) (type default)) (uuid "2307ee43-6e01-548c-b2de-0887ba5eb3df"))
+(label "OUT_3V3" (at 297.18 118.11 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "948f4902-8265-5212-b739-47384f8f4b2a"))
+(symbol (lib_id "power:PWR_FLAG") (at 20.32 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "19e7726d-d56b-53a6-8b1b-4ee1d64b8449")
+  (property "Reference" "#FLG01" (at 20.32 152.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "PWR_FLAG" (at 20.32 162.48 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#FLG01") (unit 1)))))
-(wire (pts (xy 20.32 147.32) (xy 20.32 149.86)) (stroke (width 0) (type default)) (uuid "8494de69-f2bf-5ca2-b292-7a07d9d887c3"))
-(symbol (lib_id "power:GND") (at 20.32 149.86 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "77046d8d-3f87-5708-8bdd-1d1b1a295282")
-  (property "Reference" "#PWR020" (at 20.32 144.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Value" "GND" (at 20.32 154.06 0) (effects (font (size 1.27 1.27))))
+(wire (pts (xy 20.32 157.48) (xy 20.32 160.02)) (stroke (width 0) (type default)) (uuid "520c2757-d9dc-5ae6-94d5-9c8dd71fa2a0"))
+(symbol (lib_id "power:GND") (at 20.32 160.02 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "77046d8d-3f87-5708-8bdd-1d1b1a295282")
+  (property "Reference" "#PWR020" (at 20.32 155.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "GND" (at 20.32 164.22 0) (effects (font (size 1.27 1.27))))
   
   (instances (project "vehicle_sensor" (path "/dfaf2860-6a1e-5a02-9bd0-904398b22b69" (reference "#PWR020") (unit 1)))))
-(text "PROTOTYPE. This board has not been made or tested. Someone qualified must review it before it is ordered.\nNo mains voltage on this board.\nPins as in vehicle_sensor.ino: D6 SCL, D7 SDA of the magnetic sensor. D0 is free.\nThe magnetic sensor is not on this board: it sits in its own pod, at least 30 cm away." (exclude_from_sim no) (at 35.32 142.32 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "79c4a8d8-c14b-58d9-a940-3d7a105d2ef0"))
+(text "PROTOTYPE. This board has not been made or tested. Someone qualified must review it before it is ordered.\nNo mains voltage on this board.\nPins as in vehicle_sensor.ino: D6 SCL, D7 SDA of the magnetic sensor. D0 is free.\nThe magnetic sensor is not on this board: it sits in its own pod, at least 30 cm away." (exclude_from_sim no) (at 35.32 152.48 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "79c4a8d8-c14b-58d9-a940-3d7a105d2ef0"))
 (sheet_instances (path "/" (page "1")))
 (embedded_fonts no))

@@ -10,5 +10,8 @@ SENSOR,J4,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,B4B-XH-A,"JST XH socket, 4 pins,
 AO3401A,Q1,SOT-23,AO3401A,"P-channel MOSFET, SOT-23",1,,board maker or by hand
 100k,R1,R_0805_2012Metric,100k 1% 0805,"Resistor 100k, 0805",1,,board maker or by hand
 10k,"R2,R3",R_0805_2012Metric,10k 1% 0805,"Resistor 10k, 0805",2,,board maker or by hand
+100,"R4,R5",R_0805_2012Metric,100 1% 0805,"Resistor 100, 0805",2,,board maker or by hand
+47,R6,R_1206_3216Metric,47 1% 1206,"Resistor 47, 1206",1,,board maker or by hand
 XIAO nRF52840,U1,XIAO_nRF52840_Pins,Seeed 102010710 (kit),"XIAO of the kit, with its pins",1,,by hand
 Wio-SX1262 (kit),U2,Wio-SX1262_FaceDown,"Two 1x7 pin headers, 2.54 mm","LoRa board of the kit, face down on two 1x7 pin headers",1,,by hand
+USBLC6-2SC6,U3,SOT-23-6,USBLC6-2SC6,"Protection against static and surges for two wires, SOT-23-6",1,,board maker or by hand
