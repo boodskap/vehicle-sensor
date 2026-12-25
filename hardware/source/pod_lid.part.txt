@@ -1,0 +1,27 @@
+partdown 3
+part "Pod lid" {
+  use body = part("pod_body.part")
+  material "ASA" (density: 1070 kg/m3)
+  color "#ece9e1"
+  made by print(walls: 4, infill: 40)
+  or made by print(walls: 4, infill: 40), material "PETG"
+
+  // It has no screws, because steel near the sensor would disturb it. Silicone holds and seals it.
+  param gap = 0.3 mm in 0.2..0.6 mm "Gap round the box, for silicone"
+  param skirt = 7 mm in 5..7 mm "How far it reaches over the box"
+  param skin = 2.4 mm in 2..4 mm "Lid thickness"
+  let in_x = body.out_x + 2 * gap
+  let in_y = body.out_y + 2 * gap
+
+  // Roof, drawn with its inside at z = 0
+  sketch roof_plan on xy { outline = rect(in_x + 2 * skin, in_y + 2 * skin, corner: 4.3 mm + skin) }
+  roof = extrude(roof_plan, skin)
+  // Skirt that sheds rain past the joint
+  sketch skirt_plan on xy { outline = rect(in_x + 2 * skin, in_y + 2 * skin, corner: 4.3 mm + skin) - rect(in_x, in_y, corner: 4.3 mm) }
+  rim_wall = extrude(skirt_plan, skirt, down: true)
+  // Soft edge
+  edge = chamfer(edges(roof.end, roof.sides), 1.2 mm)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(roof.end, at: [0, 0])
+}

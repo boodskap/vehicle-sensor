@@ -1,0 +1,19 @@
+partdown 3
+part "Magnetic sensor board" {
+  bought
+  designation "MMC5983MA 3-axis magnetometer breakout, I2C"
+  mass 2 g
+  color "#7a3b8f"
+  // rough: outline only. Boards differ, up to 26 x 26 mm fits
+  param x = 25.4 mm in 8..30 mm "Length"
+  param y = 25.4 mm in 8..28 mm "Width"
+  sketch plan on xy(3 mm) { outline = rect(x, y, corner: 1 mm) }
+  board = extrude(plan, 1.6 mm)
+  // The chip in the middle
+  sketch chip_plan on board.end { chip = rect(3 mm, 3 mm) }
+  chip = extrude(chip_plan, 1 mm)
+  // Foam tape under it
+  sketch foam_plan on xy { foam = rect(18 mm, 18 mm) }
+  foam = extrude(foam_plan, 3 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

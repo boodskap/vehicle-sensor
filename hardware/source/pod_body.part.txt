@@ -1,0 +1,46 @@
+partdown 3
+part "Sensor pod" {
+  material "ASA" (density: 1070 kg/m3)
+  color "#5b7fa6"
+  made by print(walls: 6, infill: 50)
+  or made by print(walls: 6, infill: 50), material "PETG", warning "Weaker than ASA on a hot day, and not tested"
+
+  // The pod sits low on the post, at the height of a car's bumper, on a cable from the solar case.
+  param room_x = 32 mm in 24..40 mm "Room for the sensor board, across"
+  param room_y = 30 mm in 24..36 mm "Room for the sensor board, up"
+  param wall = 3 mm in 2.4..4 mm "Box wall"
+  param plate_t = 6 mm in 5..10 mm "Back plate thickness"
+  param box_z = 20 mm in 18..30 mm "Box height from the post"
+  // why: the steel screws stay well away from the magnetic sensor in the middle
+  param screw_x = 45 mm in 40..60 mm "Middle to each screw"
+  let out_x = room_x + 2 * wall
+  let out_y = room_y + 2 * wall
+
+  // Plate against the post, with an ear for a screw at each side
+  sketch plate_plan on xy {
+    ears = rect(2 * screw_x + 16 mm, 28 mm, corner: 8 mm)
+    middle = rect(out_x + 8 mm, out_y + 6 mm, corner: 6 mm)
+    tongue = rect(18 mm, 20 mm, center: [0, -out_y / 2 - 8 mm], corner: 3 mm)
+    outline = ears + middle + tongue
+  }
+  plate = extrude(plate_plan, plate_t)
+  // Box round the sensor board
+  sketch box_plan on xy(plate_t) { outline = rect(out_x, out_y, corner: 4 mm) - rect(room_x, room_y, corner: 1.5 mm) }
+  box = extrude(box_plan, box_z - plate_t)
+  // Eases the corner between box and plate
+  box_root = fillet(edges(plate.end, box.sides, concave), 2 mm, run_on: false)
+
+  // The cable leaves downward, so that rain drips off it
+  sketch cable_plan on xz(out_y / 2) { cable = circle(d: 5.5 mm, center: [0, plate_t + 3.6 mm]) }
+  cable_hole = cut(cable_plan, depth: wall + 3 mm)
+  // A cable tie here takes the pull off the soldered wires
+  sketch tie_plan on plate.end { ties = repeat(rect(2.2 mm, 5 mm), at: [[-5.5 mm, -out_y / 2 - 11 mm], [5.5 mm, -out_y / 2 - 11 mm]]) }
+  ties = cut(tie_plan)
+  // One screw at each side, with a flat head
+  screws = hole(plate.end, at: [[-screw_x, 0], [screw_x, 0]], d: 5 mm)
+
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame floor = place(origin: [0, 0, plate_t], z: [0, 0, 1], x: [1, 0, 0])
+  frame rim = place(origin: [0, 0, box_z], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plate.start, at: [30 mm, 0])
+}

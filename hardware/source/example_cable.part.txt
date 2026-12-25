@@ -1,0 +1,10 @@
+partdown 3
+part "Sensor cable" {
+  bought
+  designation "Four-core cable, for the pictures only"
+  mass 30 g
+  color "#2b3339"
+  // Down from the case, along the post, and up into the pod from below
+  body = tube(along: [[0, 0, 5 mm], [0, 0, -100 mm], [33 mm, 47 mm, -150 mm], [33 mm, 47 mm, -410 mm], [0, 54.4 mm, -410 mm], [0, 54.4 mm, -341 mm]], d: 5 mm, bend: 12 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

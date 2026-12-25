@@ -1,0 +1,85 @@
+{
+ "title": "On a pipe, pulled out",
+ "format": "5.158",
+ "target": 2,
+ "body": "post_bracket",
+ "inputs": [
+  "post_bracket.gap",
+  "base.width"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d18sd4ed2166136261;axis=z;parts=5gjkq,1,1 89s35,1,0 acm94,1,0 ddtuj,1,1 f15ex,1,0 i603r,1,1 lbpk4,1,0 ojxsz,1,1 rvfg0,1,1 stak5,1,1 uojy0,5,5 zvhc7,1,0;5gjkq:contact=-46,46,-37,37 -23,64,-23,23 -122,38,3,38;ddtuj:contact=-46,46,18.1,25.7 -23,64,-10.5,10.5 -122,38,9.8,13.8;i603r:contact=-46,46,11,32 -23,64,-11,11 -122,38,17.4,35.1;ojxsz:contact=-46,46,-37,37 -23,64,-23,23 -122,38,0,9.3;rvfg0:contact=-46,46,-34.3,34.3 -23,64,-20.3,20.3 -122,38,9.3,17.4;stak5:contact=-46,46,-17.5,17.5 -23,64,-15,15 -122,38,9.8,14.8;uojy0:contact=-46,46,-31,-31,-4,23,23,-23,-23,4,31,31 -23,64,-18.5,-18.5,-4,10.5,10.5,-10.5,-10.5,4,18.5,18.5 -122,38,38,38,38,38,38,38,38,38,38,38;post_bracket.gap @ post_bracket.gap:mm1:30 @ post_bracket.gap=30;base.width @ base.width:mm1:46 @ base.width=46;ojxsz:layout=3400,0,0,0,4.6,92,87,160;#=2uv44x",
+  "strength": "formed=",
+  "answer": "source=d18sd4ed2166136261;axis=z;solid=2668385643;strength=408248422;up=[0,0,1];asked=489786120;seconds=27",
+  "edges": "1r513ue=x -15~-12 -46~-12 near max0:-14.25 max:-12|screws hole [0,1,0] from [-19.75,53,-101.75] to [-14.25,64,-96.25] 0t7z-lbb2-314-3449-tov4-@pldu;3fczp5=x 12~15 12~46 near min0:14.25 min:12|screws hole [0,1,0] from [14.25,53,-101.75] to [19.75,64,-96.25] 0t7z-em1k-314-eba2-4pg1-@nujd;1upjo4z=x 0~0 -16.4~16.4 middle min0:-5 max0:5,y 0~0 -17.4~17.4 middle min0:-5 max0:5,z 38.4~38.4 -6.5~0 near max:0 max:0|cable_hole hole [0,0,1] from [-5,-5,-12] to [5,5,0] 0t7z-lpm3-314-@fo7x"
+ },
+ "partBox": [
+  [-46,-23,-122],
+  [46,64,38]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Band 1",
+   "faces": [
+    "bands flat [-1,0,0] from [-38.75,53,20] to [-38.75,64,32] 0t7z-c520-100-v5lm-9obj-@xjxa"
+   ]
+  },
+  {
+   "name": "Band 2",
+   "faces": [
+    "bands flat [1,0,0] from [38.75,53,20] to [38.75,64,32] 0t7z-nsam-100-5gn1-3knw-@70mo"
+   ]
+  },
+  {
+   "name": "Band 3",
+   "faces": [
+    "bands flat [-1,0,0] from [-38.75,53,-106] to [-38.75,64,-94] 0t7z-lbb2-100-thqa-rmbj-@x1i0"
+   ]
+  },
+  {
+   "name": "Band 4",
+   "faces": [
+    "bands flat [1,0,0] from [38.75,53,-106] to [38.75,64,-94] 0t7z-em1k-100-9ifh-owxg-@o5ea"
+   ]
+  },
+  {
+   "name": "Pipe left",
+   "faces": [
+    "shelf flat [0,1,0] from [-46,64,-122] to [-12,64,38] 0t7z-m3x4-96-y7zy-@iqia"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["-15 mm","-12 mm"]
+   }
+  },
+  {
+   "name": "Pipe right",
+   "faces": [
+    "shelf flat [0,1,0] from [12,64,-122] to [46,64,38] 0t7z-s0yb-96-ovqz-@iqia"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["12 mm","15 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Push on the case",
+   "faces": [
+    "mount hole [0,0,-1] from [-16.4,-17.4,-6.5] to [-13.6,-14.6,0] 0t7z-f0ke-314-x10l-ll88-@4njq",
+    "mount hole [0,0,-1] from [-16.4,14.6,-6.5] to [-13.6,17.4,0] 0t7z-uky2-314-bbxg-5p57-@fg5r",
+    "mount hole [0,0,-1] from [13.6,-17.4,-6.5] to [16.4,-14.6,0] 0t7z-s3sa-314-ll88-x10l-@6ze5",
+    "mount hole [0,0,-1] from [13.6,14.6,-6.5] to [16.4,17.4,0] 0t7z-vgla-314-5p57-bbxg-@14yg"
+   ],
+   "through": [0,0,"38.4 mm"],
+   "force": [0,"-100 N",0],
+   "supports": false
+  }
+ ]
+}

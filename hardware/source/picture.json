@@ -1,0 +1,45 @@
+{
+ "model": "model.json",
+ "out": "../../docs/images",
+ "looks": {"post_bracket": "blue", "pod_body": "blue", "pod_lid": "white", "tray": "teal", "battery": "lipo", "radio": "xiao_radio", "panel": "solar_panel", "heat_switch": "cream", "sensor_board": "board", "cable": "black", "spacers": "white", "wire_sleeve": "white"},
+ "cutaway": {
+  "cut": ["hood", "base", "shade", "spacers", "wire_sleeve", "tray", "post_bracket", "panel", "pod_body", "pod_lid", "post"],
+  "plane": {"axis": "x", "at": 0, "remove": "-"},
+  "view": [-1, -0.42, 0.14],
+  "scene": [
+   {"name": "post", "box": [120, 110, 540], "at": [0, 119, -185], "look": "wood", "round": 3}
+  ],
+  "labels": {
+   "panel": ["Solar panel", "charges the battery"],
+   "hood": ["Printed case", "sheds rain"],
+   "radio": ["XIAO + LoRa radio", "tells when a car comes"],
+   "battery": ["LiPo battery", "under the tray"],
+   "post_bracket": ["Post bracket", "up in the sun"],
+   "post": ["Wooden post", "firm, beside the drive"],
+   "cable": ["Cable", "in a loop, so rain drips off"],
+   "sensor_board": ["Magnetic sensor", "feels the steel of a car"],
+   "pod_lid": ["Pod lid", "silicone, no screws"],
+   "pod_body": ["Sensor pod", "at least 30 cm below the case"]
+  }
+ },
+ "exploded": {
+  "hide": ["cable"],
+  "rows": ["panel", "shade", ["spacers", "wire_sleeve"], "hood", "radio", "tray", ["battery", "heat_switch"], "base", "post_bracket", ["pod_body", "sensor_board", "pod_lid"]],
+  "shift": {"sensor_board": [0, -28, 0], "pod_lid": [0, -56, 0]},
+  "labels": {
+   "panel": ["Solar panel", "5 V, 60 mA, 68 × 37 mm"],
+   "shade": ["Sunshade", "printed"],
+   "spacers": ["Spacers", "printed, air gap for cooling"],
+   "hood": ["Hood", "printed"],
+   "radio": ["XIAO nRF52840 + LoRa", "Wio-SX1262, 865 MHz"],
+   "tray": ["Tray", "printed"],
+   "battery": ["LiPo battery", "500 mAh, protected"],
+   "heat_switch": ["Heat switch", "KSD9700, 40 °C, N/C"],
+   "base": ["Base", "printed"],
+   "post_bracket": ["Post bracket", "printed"],
+   "pod_body": ["Sensor pod", "printed"],
+   "sensor_board": ["Magnetic sensor board", "MMC5983MA, I2C"],
+   "pod_lid": ["Pod lid", "printed, glued with silicone"]
+  }
+ }
+}

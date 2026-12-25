@@ -1,0 +1,40 @@
+partdown 3
+assembly "Solar vehicle sensor" {
+  use base = part("base.part")
+  use hood = part("hood.part")
+  use tray = part("tray.part")
+  use shade = part("shade.part")
+  use spacers = part("spacer.part", copies: 4)
+  use wire_sleeve = part("spacer.part", bore: 4 mm)
+  use battery = part("battery.part")
+  use heat_switch = part("heat_switch.part")
+  use radio = part("radio.part")
+  use panel = part("panel.part")
+  use post_bracket = part("post_bracket.part")
+  use pod_body = part("pod_body.part")
+  use pod_lid = part("pod_lid.part")
+  use sensor_board = part("sensor_board.part")
+
+  // why: the solar panel's current and the radio must stay away from the magnetic sensor
+  param drop = 330 mm in 300..800 mm "From the case down to the sensor"
+
+  joint tray_on = fixed(base.home, tray.home, same_way: true)
+  joint hood_on = fixed(base.home, hood.home, same_way: true)
+  joint spacers_on = fixed(hood.posts, spacers.foot)
+  joint sleeve_on = fixed(hood.wire_seat, wire_sleeve.foot)
+  joint shade_on = fixed(wire_sleeve.head, shade.seat)
+  joint panel_on = fixed(shade.panel_seat, panel.foot)
+  joint bracket_on = fixed(base.home, post_bracket.seat, same_way: true)
+  frame battery_at = place(origin: [0, 0, 9.75 mm], z: [0, 0, 1])
+  frame switch_at = place(origin: [21.9 mm, 0, 9.75 mm], z: [0, 0, 1])
+  frame radio_at = place(origin: [21.5 mm, 0, 17.35 mm], z: [0, 0, 1])
+  joint battery_in = fixed(battery_at, battery.foot)
+  joint switch_in = fixed(switch_at, heat_switch.foot)
+  joint radio_in = fixed(radio_at, radio.foot)
+
+  // The pod is on the same face of the post, lower down
+  frame pod_at = place(origin: [0, 64 mm, 0 mm - drop], z: [0, -1, 0], x: [1, 0, 0])
+  joint pod_on = fixed(pod_at, pod_body.foot, same_way: true)
+  joint lid_on = fixed(pod_body.rim, pod_lid.seat, same_way: true)
+  joint board_in = fixed(pod_body.floor, sensor_board.foot, same_way: true)
+}
