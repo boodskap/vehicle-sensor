@@ -9,10 +9,10 @@
  ],
  "partMaterial": "ASA",
  "madeFor": {
-  "loads": "source=d18sd4ed2166136261;axis=z;parts=5gjkq,1,1 89s35,1,0 acm94,1,0 ddtuj,1,1 f15ex,1,0 i603r,1,1 lbpk4,1,0 ojxsz,1,1 rvfg0,1,1 stak5,1,1 uojy0,5,5 zvhc7,1,0;5gjkq:contact=-46,46,-37,37 -23,64,-23,23 -122,38,3,38;ddtuj:contact=-46,46,18.1,25.7 -23,64,-10.5,10.5 -122,38,9.8,13.8;i603r:contact=-46,46,11,32 -23,64,-11,11 -122,38,17.4,35.1;ojxsz:contact=-46,46,-37,37 -23,64,-23,23 -122,38,0,9.3;rvfg0:contact=-46,46,-34.3,34.3 -23,64,-20.3,20.3 -122,38,9.3,17.4;stak5:contact=-46,46,-17.5,17.5 -23,64,-15,15 -122,38,9.8,14.8;uojy0:contact=-46,46,-31,-31,-4,23,23,-23,-23,4,31,31 -23,64,-18.5,-18.5,-4,10.5,10.5,-10.5,-10.5,4,18.5,18.5 -122,38,38,38,38,38,38,38,38,38,38,38;post_bracket.gap @ post_bracket.gap:mm1:30 @ post_bracket.gap=30;base.width @ base.width:mm1:46 @ base.width=46;ojxsz:layout=3400,0,0,0,4.6,92,87,160;#=2uv44x",
+  "loads": "source=d1xj70s12166136261;axis=z;parts=5gjkq,1,1 89s35,1,0 acm94,1,0 ddtuj,1,1 f15ex,1,0 i603r,1,1 lbpk4,1,0 ojxsz,1,1 rvfg0,1,1 stak5,1,1 uojy0,5,0 zvhc7,1,0;5gjkq:contact=-46,46,-37,37 -23,64,-23,23 -122,38,3,38;ddtuj:contact=-46,46,18.1,25.7 -23,64,-10.5,10.5 -122,38,9.8,13.8;i603r:contact=-46,46,11,32 -23,64,-11,11 -122,38,17.4,35.1;ojxsz:contact=-46,46,-37,37 -23,64,-23,23 -122,38,0,9.3;rvfg0:contact=-46,46,-34.3,34.3 -23,64,-20.3,20.3 -122,38,9.3,17.4;stak5:contact=-46,46,-17.5,17.5 -23,64,-15,15 -122,38,9.8,14.8;post_bracket.gap @ post_bracket.gap:mm1:30 @ post_bracket.gap=30;base.width @ base.width:mm1:46 @ base.width=46;ojxsz:layout=3400,0,0,0,4.6,92,87,160;#=sb7maq",
   "strength": "formed=",
-  "answer": "source=d18sd4ed2166136261;axis=z;solid=2668385643;strength=1723651501;up=[0,0,1];asked=1570823011;seconds=40",
-  "edges": "1upjo4z=x 0~0 -16.4~16.4 middle min0:-5 max0:5,y 0~0 -17.4~17.4 middle min0:-5 max0:5,z 38.4~38.4 -6.5~0 near max:0 max:0|cable_hole hole [0,0,1] from [-5,-5,-12] to [5,5,0] 0t7z-lpm3-314-@fo7x"
+  "answer": "source=d1xj70s12166136261;axis=z;solid=3361910912;strength=46744378;up=[0,0,1];asked=1950496752;seconds=53",
+  "edges": "1iws6rf=x 0~0 -16.4~16.4 middle min0:-5 max0:5,y 0~0 -17.4~17.4 middle min0:-5 max0:5,z 41.4~41.4 -6.5~0 near max:0 max:0|cable_hole hole [0,0,1] from [-5,-5,-16] to [5,5,0] 0t7z-lpm3-314-@fo7x"
  },
  "partBox": [
   [-46,-23,-122],
@@ -71,7 +71,7 @@
     "mount hole [0,0,-1] from [13.6,-17.4,-6.5] to [16.4,-14.6,0] 0t7z-s3sa-314-ll88-x10l-@6ze5",
     "mount hole [0,0,-1] from [13.6,14.6,-6.5] to [16.4,17.4,0] 0t7z-vgla-314-5p57-bbxg-@14yg"
    ],
-   "through": [0,0,"38.4 mm"],
+   "through": [0,0,"41.4 mm"],
    "force": [0,0,"-3 N"],
    "supports": false
   }

@@ -3,13 +3,13 @@ part "Post bracket" {
   use base = part("base.part")
   material "ASA" (density: 1070 kg/m3)
   color "#c9c4b6"
-  made by print(walls: 8, infill: 60)
-  or made by print(walls: 8, infill: 60), material "PETG", warning "Weaker than ASA on a hot day, and not tested"
+  made by print(walls: 8, infill: 100)
+  or made by print(walls: 8, infill: 100), material "PETG", warning "Weaker than ASA on a hot day, and not tested"
 
   // why: metal close behind the antenna spoils its range. With 30 mm here, the antenna in the
   // hood's far wall is about 85 mm from the post, near a quarter of the radio's 347 mm wave.
   param gap = 30 mm in 15..50 mm "From the post plate to the case"
-  param shelf_t = 12 mm in 8..16 mm "Shelf thickness"
+  param shelf_t = 16 mm in 8..16 mm "Shelf thickness"
   param plate_t = 11 mm in 6..12 mm "Post plate thickness"
   param plate_w = 92 mm in 88..120 mm "Post plate width"
   param plate_h = 122 mm in 122..160 mm "Post plate height"

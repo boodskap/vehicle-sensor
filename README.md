@@ -32,7 +32,7 @@ flowchart LR
 
 ## Contents
 
-[How it fits together](#how-it-fits-together) · [How it notices a car](#how-it-notices-a-car) · [Parts and cost](#parts-and-cost) · [Printing](#printing) · [Wiring](#wiring) · [Loading the firmware](#loading-the-firmware) · [Putting it together](#putting-it-together) · [Finding the place](#finding-the-place) · [Setting it up](#setting-it-up) · [LoRaWAN](#using-a-lorawan-gateway) · [Battery](#battery) · [Limits](#limits) · [To make this a product](#to-make-this-a-product)
+[How it fits together](#how-it-fits-together) · [How it notices a car](#how-it-notices-a-car) · [Parts and cost](#parts-and-cost) · [Printing](#printing) · [Wiring](#wiring) · [Circuit board](#circuit-board) · [Loading the firmware](#loading-the-firmware) · [Putting it together](#putting-it-together) · [Finding the place](#finding-the-place) · [Setting it up](#setting-it-up) · [LoRaWAN](#using-a-lorawan-gateway) · [Battery](#battery) · [Limits](#limits) · [To make this a product](#to-make-this-a-product)
 
 ## How it fits together
 
@@ -64,7 +64,7 @@ At 1.9 m from the middle, the test at sensitivity 7 noticed all of 20 cars at 20
 
 ## Parts and cost
 
-About **₹3,040** for one sensor, before delivery. Prices were seen on Indian shops' pages or in search results in December 2026, and those marked "est." are our estimates. The home receiver is separate and costs about ₹3,100. One receiver serves all your sensors.
+About **₹3,130** for one hand-wired sensor, before delivery. Prices were seen on Indian shops' pages or in search results in December 2026, and those marked "est." are our estimates. The home receiver is separate and costs about ₹3,100. One receiver serves all your sensors.
 
 | Part | About ₹ |
 |---|---|
@@ -76,7 +76,7 @@ About **₹3,040** for one sensor, before delivery. Prices were seen on Indian s
 | KSD9700 heat switch, 40 °C, normally closed ([iFuture](https://ifuturetech.org/product/ksd9700-250v-5a-plastic-thermostatic-temperature-switch-nc-40-c/)) | 25 |
 | 1N5819 Schottky diode ([Quartz Components](https://quartzcomponents.com/products/1n5819-shottky-barrier-diode)) | 3 |
 | 1N4733A zener diode, 5.1 V 1 W ([pack of 5](https://www.electroncomponents.com/5V1-Zener-Diode-1W-IN4733)) | 15 |
-| About 325 g of ASA filament | 325 (est.) |
+| About 410 g of ASA filament | 410 (est.) |
 | Stainless screws: M2.5 × 10 mm pan head (4, for the hood); M2.5 × 14 mm, 4 countersunk (bracket) and 3 pan head (tray); M2.5 × 12 mm countersunk with plain nuts (4, for the sunshade); four 5 mm screws for the bracket; two 4 mm pan head screws for the pod, brass if you can get them | 130 (est.) |
 | Four-core outdoor cable of up to 1 m and at most 5 mm thick, cable ties, neutral-cure silicone, foam tape, thin wire, heat-shrink tube | 150 (est.) |
 
@@ -94,9 +94,11 @@ Print in ASA, which stands the sun, with a 0.4 mm nozzle and 0.2 mm layers. By o
 | `case_base`, `hood`, `sunshade`, `wire_sleeve` | 1 each | 4, 30% |
 | `tray` | 1 | 3, 40% |
 | `spacer_print_4` | 4 | 4, 100% |
-| `post_bracket` | 1 | 8, 60% |
+| `post_bracket` | 1 | 8, 100% (solid) |
 | `sensor_pod` | 1 | 6, 50% |
 | `pod_lid` | 1 | 4, 40% |
+
+**Do not mix in parts from before 25 December 2026, 23:00 India time.** The hood was made 3 mm taller for the circuit board, and the post bracket was made stronger for it.
 
 The two [`all_printed_parts`](hardware) 3MF files are ready-arranged plates with a complete set. [`vehicle_sensor.step`](hardware/vehicle_sensor.step) is for changing the parts in a CAD program.
 
@@ -126,8 +128,53 @@ The diagram is also in [a PDF](docs/wiring_diagram.pdf) for printing.
 The radio board uses D1 to D5 and D8 to D10, so leave those free. The BAT pads are under the XIAO: solder that lead before the radio board covers them.
 
 - **Take off the sensor board's light.** Many boards have a power LED, which takes 1 mA or more day and night and would empty the battery in about two weeks without sun. Remove it or its resistor, or cut the jumper that is made for it.
-- **The board needs its own pull-up resistors** on SCL and SDA. Most have them.
+- **The board needs its own pull-up resistors** on SCL and SDA. Most have them. Our circuit board below brings its own.
 - **Before you connect the battery,** check with a meter that no wire of the cable touches another.
+
+## Circuit board
+
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
+The board replaces the wiring in the solar case. The radio boards are the same bought ones, and the program does not change. The magnetic sensor stays on its own bought board in the pod. The radio boards are simplified in the pictures.
+
+> [!IMPORTANT]
+> This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it.
+
+**What is different from the hand wiring:** a transistor keeps a reversed battery away from the XIAO, two 10 kΩ resistors hold up SCL and SDA in case the sensor board has none, and three capacitors steady the supply. D0 is not joined to the radio board, so no pin has to be cut.
+
+**Files,** in [`hardware/pcb`](hardware/pcb):
+
+| File | For |
+|---|---|
+| `vehicle_sensor.kicad_pro`, `.kicad_sch`, `.kicad_pcb`, `lib` | Editing in KiCad 9 |
+| [`fabrication/vehicle_sensor_gerbers.zip`](hardware/pcb/fabrication/vehicle_sensor_gerbers.zip) | The board maker: 2 layers, 1.6 mm, lead-free finish |
+| [`vehicle_sensor_parts_list.csv`](hardware/pcb/fabrication/vehicle_sensor_parts_list.csv), `vehicle_sensor_placement.csv` | Assembly. Shop part numbers are left empty, so fill them in and look at each part's direction in the maker's preview |
+| [`vehicle_sensor_schematic.pdf`](hardware/pcb/fabrication/vehicle_sensor_schematic.pdf), [`vehicle_sensor_assembly_drawing.pdf`](hardware/pcb/fabrication/vehicle_sensor_assembly_drawing.pdf) | Building and reviewing |
+| `board.py`, `fit.json` | The short description that the board was made from, and the check that it fits the case |
+
+**The plugs:**
+
+| Socket | What goes in |
+|---|---|
+| BATTERY, JST PH, 2 pins | The battery |
+| SOLAR, JST XH, 2 pins | The panel |
+| HEAT SW, JST XH, 3 pins | The heat switch, on the two outer pins |
+| SENSOR, JST XH, 4 pins | The cable to the pod: 3V to VCC, G to GND, CL to SCL, DA to SDA |
+
+**Build it in this order:**
+
+1. Solder the small parts, or have the board maker do it, and then the sockets.
+2. Solder a short stiff wire to each BAT pad under the XIAO, standing straight down. Plus and minus are marked on the XIAO and on the board. Put the XIAO on with the wires through the two inner holes. Check that they touch neither each other nor another pad, then solder the 14 pins and the two wires.
+3. Solder two rows of seven pins for the radio board, and plug it on **face down, with its button at the end marked BUTTON**. The wrong way round puts the supply on the wrong pins. Fit the antenna.
+4. Cut everything on the underside to 2 mm or less. With a meter, check that BAT+ and GND, 3V3 and GND, and 5V and GND are not joined.
+5. Bring the pod's cable up through the case and the tray's opening before you crimp its plug. Check each of its four wires with the meter.
+6. Give it power from USB only at first, without the battery, and load the program.
+
+Then follow [Putting it together](#putting-it-together), but **screw the tray down first**. Pass the cable ties through the tray's slots, lay the board on 2.5 mm thick foam tape that does not conduct, and close the ties over it. The steel heads of the tray's screws lie just below the board: no pin may touch them. Use no screws here, because the battery is right below. Check the battery's polarity with a meter, plug it in without USB, and keep the antenna away from the board and the battery.
+
+The height of the radio kit's sockets is our estimate, so measure a kit before you order boards. The board needs the 3 mm taller hood of these files.
 
 ## Loading the firmware
 
@@ -150,7 +197,7 @@ To try the magnetic sensor by itself, load [`firmware/field_meter`](firmware/fie
 First load the firmware and try everything on the table. **Finish all the soldering before the battery goes into the case.** If you have to change the plug on the battery, cut and join one wire at a time, so that the two never touch.
 
 1. Bring the cable up through the bracket and the case base before you solder it. It is at most 1 m long.
-2. Screw the base to the bracket from below, with four countersunk M2.5 × 14 mm screws. Their heads sit 4 mm deep, and a long side of the case faces the post.
+2. Screw the base to the bracket from below, with four countersunk M2.5 × 14 mm screws. Their heads sit 8 mm deep, and a long side of the case faces the post.
 3. Lead the cable up through the tray's opening, strap both boards to the tray, and finish all the wiring with the battery out of the case and unplugged. Put a cable tie round the cable inside, so that it cannot be pulled out.
 4. At the other end, push the cable into the pod from below and solder it to the sensor board. Stick the board flat to the pod's floor with foam tape. It must not be able to move. Tie the cable to the tongue under the pod with a **plastic** cable tie.
 5. Try the sensor again. Then coat the solder joints with neutral-cure silicone, close the cable's hole with it, and glue on the lid with a bead all round. Use no screws and no metal clips here.
@@ -245,11 +292,11 @@ Solar charging stops while the battery is above 40 °C, which on a hot day can m
 
   | Mount | Pushed down | Pulled off the post | Pushed sideways |
   |---|---|---|---|
-  | Post bracket on four screws | 6.6 | 2.0 | 2.8 |
-  | Post bracket on two bands round a pipe | 5.5 | 2.0 | 2.4 |
+  | Post bracket on four screws | 9.6 | 2.5 | 3.3 |
+  | Post bracket on two bands round a pipe | 7.9 | 2.4 | 3.4 |
   | Sensor pod on two screws | 3.5 | 2.7 | 3.0 |
 
-  A poor print of the bracket could break at a bit over half of that pull. The bracket's load for 10 years came out far above the goal. Screws, bands and the post were not checked, and a car that hits it will break it. Do not put it where it could fall on somebody.
+  A poor print of the bracket could break at about 70% of that pull. The bracket's load for 10 years came out far above the goal. Screws, bands and the post were not checked, and a car that hits it will break it. Do not put it where it could fall on somebody.
 - **Lightning** near the post can destroy the electronics.
 - **Privacy.** It says when people are at home. Readings to the home receiver are signed, so they cannot be forged without your key, but they are not encrypted. LoRaWAN encrypts them. Tell the people who live with it, and do not watch a neighbour's drive or a public road.
 - **Radio rules.** The home link uses 865.4 MHz, in India's licence-exempt 865 to 868 MHz band. Other countries have other rules.
@@ -265,7 +312,7 @@ Solar charging stops while the battery is above 40 °C, which on a hot day can m
 - A second kind of sensor, such as radar or ultrasound, to confirm a car.
 - An acceleration sensor in the pod, to tell a pod that was knocked or tilts from a car.
 - A sensor that wakes the processor by itself, in place of looking twice a second.
-- One circuit board for each housing, with protection against surges on the cable, and a sealed, potted pod that could also go into the ground.
+- One circuit board with its own certified radio module in place of the two bought boards, with protection against surges on the cable. A small one for the magnetic sensor in a sealed, potted pod, which could also go into the ground.
 - A cell for high temperatures, or lithium iron phosphate, and a charger with a temperature sensor.
 - A different key in each unit, set at the factory, and encryption on the home link too.
 - A watchdog, software updates by radio or Bluetooth, and a test jig with a coil for the production line.
@@ -288,7 +335,7 @@ Solar charging stops while the battery is above 40 °C, which on a hot day can m
 | [`firmware/vehicle_sensor`](firmware/vehicle_sensor) | The program. `vehicle_watch.h` decides what is a vehicle, `mmc5983.h` reads the magnetic sensor, and `report_pace.h` holds back a busy drive. `sensor_node.h` and `sensor_link.h` are shared with other sensor products and come from the [receiver's repository](https://github.com/boodskap/lora-receiver) |
 | [`firmware/field_meter`](firmware/field_meter) | A small tool that shows the magnetic change over USB |
 | [`lorawan`](lorawan) | Payload formatter for The Things Stack and ChirpStack |
-| [`hardware`](hardware) | STL, 3MF and STEP files, and the source of the 3D model in `source` |
+| [`hardware`](hardware) | STL, 3MF and STEP files, the source of the 3D model in `source`, and the circuit board in `pcb` |
 | [`docs`](docs) | Wiring diagram and pictures |
 | [`tests`](tests) | Checks that need no hardware: `tests/run.sh` drives pretend cars past a pretend sensor chip |
 
