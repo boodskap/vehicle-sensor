@@ -4,6 +4,10 @@ A small solar sensor that you can print and build yourself. It stands beside the
 
 ![Seen from above: a car on the drive, and the post with the sensor pod half a metre from its side. The pod belongs away from gates, the street, power cables and posts that sway](docs/images/where_it_goes.png)
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a proof of concept, meant for a company to take and develop into a finished product. The program compiles and its logic is tested on a computer, but nothing has been printed, wired or tried with a real car yet. Have someone qualified check the design and the wiring before you use it.
 
@@ -133,9 +137,7 @@ The radio board uses D1 to D5 and D8 to D10, so leave those free. The BAT pads a
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#vehicle-sensor).
 
 The board replaces the wiring in the solar case. The radio boards are the same bought ones, and the program does not change. The magnetic sensor stays on its own bought board in the pod. The radio boards are simplified in the pictures.
 
