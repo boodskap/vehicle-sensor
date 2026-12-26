@@ -144,6 +144,8 @@ The board replaces the wiring in the solar case. The radio boards are the same b
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it.
 
+**Try its shape on paper first.** Print the [paper template](hardware/pcb/fabrication/vehicle_sensor_paper_template.pdf) on A4 at 100 % ("Actual size"), check its rulers, stick it on card, cut it out and lay it in the printed case. It shows the outline, the screw holes and the height, not the circuit.
+
 **What is different from the hand wiring:** a transistor keeps a reversed battery away from the XIAO, two 10 kΩ resistors hold up SCL and SDA in case the sensor board has none, and three capacitors steady the supply. A surge protection chip (U3, USBLC6-2SC6) sits right at the pod cable's plug, with 47 Ω in the cable's supply (R6) and 100 Ω in SCL and SDA (R4 and R5) behind it. It is meant to take static and the spikes that distant lightning puts on the cable, and does not help against a direct or near strike. D0 is not joined to the radio board, so no pin has to be cut.
 
 **Files,** in [`hardware/pcb`](hardware/pcb):
